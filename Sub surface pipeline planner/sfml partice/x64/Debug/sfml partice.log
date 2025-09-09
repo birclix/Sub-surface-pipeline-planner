@@ -1,0 +1,46 @@
+﻿  sfml partice.cpp
+C:\Users\abdul\OneDrive\Desktop\Sub surface pipeline planner\sfml partice\sfml partice.cpp(408,50): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\abdul\OneDrive\Desktop\Sub surface pipeline planner\sfml partice\sfml partice.cpp(408,50): warning C4244:         with
+C:\Users\abdul\OneDrive\Desktop\Sub surface pipeline planner\sfml partice\sfml partice.cpp(408,50): warning C4244:         [
+C:\Users\abdul\OneDrive\Desktop\Sub surface pipeline planner\sfml partice\sfml partice.cpp(408,50): warning C4244:             T=unsigned int
+C:\Users\abdul\OneDrive\Desktop\Sub surface pipeline planner\sfml partice\sfml partice.cpp(408,50): warning C4244:         ]
+C:\Users\abdul\OneDrive\Desktop\Sub surface pipeline planner\sfml partice\sfml partice.cpp(420,75): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\abdul\OneDrive\Desktop\Sub surface pipeline planner\sfml partice\sfml partice.cpp(420,75): warning C4244:         with
+C:\Users\abdul\OneDrive\Desktop\Sub surface pipeline planner\sfml partice\sfml partice.cpp(420,75): warning C4244:         [
+C:\Users\abdul\OneDrive\Desktop\Sub surface pipeline planner\sfml partice\sfml partice.cpp(420,75): warning C4244:             T=unsigned int
+C:\Users\abdul\OneDrive\Desktop\Sub surface pipeline planner\sfml partice\sfml partice.cpp(420,75): warning C4244:         ]
+C:\Users\abdul\OneDrive\Desktop\Sub surface pipeline planner\sfml partice\sfml partice.cpp(420,51): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\abdul\OneDrive\Desktop\Sub surface pipeline planner\sfml partice\sfml partice.cpp(420,51): warning C4244:         with
+C:\Users\abdul\OneDrive\Desktop\Sub surface pipeline planner\sfml partice\sfml partice.cpp(420,51): warning C4244:         [
+C:\Users\abdul\OneDrive\Desktop\Sub surface pipeline planner\sfml partice\sfml partice.cpp(420,51): warning C4244:             T=unsigned int
+C:\Users\abdul\OneDrive\Desktop\Sub surface pipeline planner\sfml partice\sfml partice.cpp(420,51): warning C4244:         ]
+C:\Users\abdul\OneDrive\Desktop\Sub surface pipeline planner\sfml partice\sfml partice.cpp(641,35): warning C4244: 'argument': conversion from 'double' to 'T', possible loss of data
+C:\Users\abdul\OneDrive\Desktop\Sub surface pipeline planner\sfml partice\sfml partice.cpp(641,35): warning C4244:         with
+C:\Users\abdul\OneDrive\Desktop\Sub surface pipeline planner\sfml partice\sfml partice.cpp(641,35): warning C4244:         [
+C:\Users\abdul\OneDrive\Desktop\Sub surface pipeline planner\sfml partice\sfml partice.cpp(641,35): warning C4244:             T=float
+C:\Users\abdul\OneDrive\Desktop\Sub surface pipeline planner\sfml partice\sfml partice.cpp(641,35): warning C4244:         ]
+C:\Users\abdul\OneDrive\Desktop\Sub surface pipeline planner\sfml partice\sfml partice.cpp(640,35): warning C4244: 'argument': conversion from 'double' to 'T', possible loss of data
+C:\Users\abdul\OneDrive\Desktop\Sub surface pipeline planner\sfml partice\sfml partice.cpp(640,35): warning C4244:         with
+C:\Users\abdul\OneDrive\Desktop\Sub surface pipeline planner\sfml partice\sfml partice.cpp(640,35): warning C4244:         [
+C:\Users\abdul\OneDrive\Desktop\Sub surface pipeline planner\sfml partice\sfml partice.cpp(640,35): warning C4244:             T=float
+C:\Users\abdul\OneDrive\Desktop\Sub surface pipeline planner\sfml partice\sfml partice.cpp(640,35): warning C4244:         ]
+C:\Users\abdul\OneDrive\Desktop\Sub surface pipeline planner\sfml partice\sfml partice.cpp(714,75): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\abdul\OneDrive\Desktop\Sub surface pipeline planner\sfml partice\sfml partice.cpp(714,75): warning C4244:         with
+C:\Users\abdul\OneDrive\Desktop\Sub surface pipeline planner\sfml partice\sfml partice.cpp(714,75): warning C4244:         [
+C:\Users\abdul\OneDrive\Desktop\Sub surface pipeline planner\sfml partice\sfml partice.cpp(714,75): warning C4244:             T=unsigned int
+C:\Users\abdul\OneDrive\Desktop\Sub surface pipeline planner\sfml partice\sfml partice.cpp(714,75): warning C4244:         ]
+C:\Users\abdul\OneDrive\Desktop\Sub surface pipeline planner\sfml partice\sfml partice.cpp(714,51): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\abdul\OneDrive\Desktop\Sub surface pipeline planner\sfml partice\sfml partice.cpp(714,51): warning C4244:         with
+C:\Users\abdul\OneDrive\Desktop\Sub surface pipeline planner\sfml partice\sfml partice.cpp(714,51): warning C4244:         [
+C:\Users\abdul\OneDrive\Desktop\Sub surface pipeline planner\sfml partice\sfml partice.cpp(714,51): warning C4244:             T=unsigned int
+C:\Users\abdul\OneDrive\Desktop\Sub surface pipeline planner\sfml partice\sfml partice.cpp(714,51): warning C4244:         ]
+C:\Users\abdul\OneDrive\Desktop\Sub surface pipeline planner\sfml partice\sfml partice.cpp(791,55): warning C4244: 'argument': conversion from 'T' to 'T', possible loss of data
+C:\Users\abdul\OneDrive\Desktop\Sub surface pipeline planner\sfml partice\sfml partice.cpp(791,55): warning C4244:         with
+C:\Users\abdul\OneDrive\Desktop\Sub surface pipeline planner\sfml partice\sfml partice.cpp(791,55): warning C4244:         [
+C:\Users\abdul\OneDrive\Desktop\Sub surface pipeline planner\sfml partice\sfml partice.cpp(791,55): warning C4244:             T=unsigned int
+C:\Users\abdul\OneDrive\Desktop\Sub surface pipeline planner\sfml partice\sfml partice.cpp(791,55): warning C4244:         ]
+C:\Users\abdul\OneDrive\Desktop\Sub surface pipeline planner\sfml partice\sfml partice.cpp(791,55): warning C4244:         and
+C:\Users\abdul\OneDrive\Desktop\Sub surface pipeline planner\sfml partice\sfml partice.cpp(791,55): warning C4244:         [
+C:\Users\abdul\OneDrive\Desktop\Sub surface pipeline planner\sfml partice\sfml partice.cpp(791,55): warning C4244:             T=float
+C:\Users\abdul\OneDrive\Desktop\Sub surface pipeline planner\sfml partice\sfml partice.cpp(791,55): warning C4244:         ]
+  sfml partice.vcxproj -> C:\Users\abdul\OneDrive\Desktop\Sub surface pipeline planner\x64\Debug\sfml partice.exe
